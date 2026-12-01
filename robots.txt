@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://laboratorium-zabawy.vercel.app/sitemap.xml
